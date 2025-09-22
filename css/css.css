@@ -1,0 +1,118 @@
+/* Resetta margini e padding di default */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body e font generali */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #1e1e1e;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Sezioni generali */
+section {
+    padding: 40px 0;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+/* Home */
+#home {
+    background-color: #e4e4e4;
+    text-align: center;
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
+
+/* Requisiti Platino */
+#requisiti {
+    background-color: #fff;
+    border-top: 5px solid #1e1e1e;
+}
+
+#requisiti ul {
+    list-style-type: none;
+    margin-top: 20px;
+}
+
+#requisiti ul li {
+    margin-bottom: 10px;
+}
+
+/* Suggerimenti */
+#suggerimenti {
+    background-color: #f9f9f9;
+}
+
+#suggerimenti ul {
+    list-style-type: disc;
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+#suggerimenti ul li {
+    margin-bottom: 10px;
+}
+
+#suggerimenti strong {
+    color: #1e1e1e;
+}
+
+/* Footer */
+footer {
+    background-color: #1e1e1e;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    font-size: 14px;
+}
